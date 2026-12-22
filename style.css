@@ -24,7 +24,7 @@ body {
 header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 20px; }
 header { padding-top: 32px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
 header a.brand { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
-nav { margin-top: 8px; display: flex; gap: 20px; flex-wrap: wrap; }
+nav { margin-top: 8px; display: flex; gap: 2px 20px; flex-wrap: wrap; }
 nav a { color: var(--muted); text-decoration: none; padding: 6px 0; }
 nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
 main { padding-top: 24px; padding-bottom: 48px; }
@@ -49,3 +49,14 @@ footer { padding-bottom: 40px; color: var(--muted); font-size: 14px; border-top:
 .shots img { height: 420px; width: auto; border-radius: 18px; scroll-snap-align: start; flex: none; }
 @media (max-width: 480px) { .shots img { height: 360px; } }
 .cta { text-align: center; font-weight: 600; margin-top: 24px; }
+
+/* Guides */
+.notation { margin: 12px 0 8px; }
+.notation img { display: block; width: 100%; height: auto; background: #fff; border-radius: 14px; border: 1px solid var(--border); }
+.notation figcaption { color: var(--muted); font-size: 15px; margin-top: 6px; }
+.count { font: 600 18px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .02em; }
+.count .rest { color: var(--muted); font-weight: 400; }
+.app-box { display: flex; gap: 16px; align-items: center; margin-top: 36px; padding: 16px; border: 1px solid var(--border); border-radius: 18px; }
+.app-box img { border-radius: 16px; flex: none; }
+.app-box p { margin: 0 0 6px; }
+.guides { padding-left: 20px; }
